@@ -4,81 +4,80 @@ title: Ce que j'ai appris sur l'ambivalence & comment ça peut aider
 excerpt: ''
 
 ---
+Vous êtes face à un choix! Mais impossible de prendre une décision! Vous vous sentez paralysé. Impossible de départager entre les deux options qui s'offrent à vous!
 
-Vous êtes face à un choix! Mais impossible de prendre une décision! Vous vous sentez paralysé. Impossible de départager entre les deux options qui s'offrent à vous! 
-
-Que faire? 
+Que faire?
 
 Avant de pouvoir déterminer quoi faire, il faut comprendre ce qu'il se passe. Bien souvent cette hésitation devant un choix important est le résultat d'une ambivalence.
 
-Mais c'est quoi au juste l'ambivalence? 
+Mais c'est quoi au juste l'ambivalence?
 
-On est ambivalent lorsque l'on voit autant les aspect positifs, que les aspect négatifs de quelque chose. On reconnaît les coûts et les bénéfices de chacun des aspects de notre choix. On pèse le pour et le contre. Il nous semble alors très difficile, voir impossible de prendre une décision. 
+On est ambivalent lorsque l'on voit autant les aspect positifs, que les aspect négatifs de quelque chose. On reconnaît les coûts et les bénéfices de chacun des aspects de notre choix. On pèse le pour et le contre. Il nous semble alors très difficile, voir impossible de prendre une décision.
 
-À contrario, lorsque l'on a arrêté notre choix, on a une opinion majoritairement positive ou négative du sujet. On a tranché! Lorsque l'on est pour quelque chose, à nos yeux, les aspects positifs dépassent largement les aspects négatifs. Tandis que lorsqu'on est contre quelque chose, les inconvénients nous semblent beaucoup plus important que les avantages. 
+À contrario, lorsque l'on a arrêté notre choix, on a une opinion majoritairement positive ou négative du sujet. On a tranché! Lorsque l'on est pour quelque chose, à nos yeux, les aspects positifs dépassent largement les aspects négatifs. Tandis que lorsqu'on est contre quelque chose, les inconvénients nous semblent beaucoup plus important que les avantages.
 
-Et concrètement ça ressemble à quoi? 
+Et concrètement ça ressemble à quoi?
 
-L'ambivalence peut se montrer sous plusieurs formes. 
+L'ambivalence peut se montrer sous plusieurs formes.
 
-Différents types de choix: 
+Différents types de choix:
 
-On peut hésiter entre 2 options complètements différentes. Par exemple entre 2 emplois ou programmes d'études ou entre 2 desserts différents. Ici on veut choisir entre A ou B. 
+On peut hésiter entre 2 options complètements différentes. Par exemple entre 2 emplois ou programmes d'études ou entre 2 desserts différents. Ici on veut choisir entre A ou B.
 
-On peut aussi hésiter entre faire quelque chose ou ne pas le faire. C'est ce qu'il se passe par exemple lorsqu'au 1er janvier on se met comme objectif de se mettre au sport et que certains matins on à pas envie de sortir de son lit pour aller au gym ou pour faire son yoga matinal. C'est aussi ce qu'il se passe lorsqu'on est dans un emploi qui ne nous convient plus mais qu'on se sent trop épuisé pour chercher un emploi. On voit pourquoi on devrait chercher mais on se sent épuisés et rester dans le statut quo nous permet de ne pas dépenser de l'énergie dans une recherche d'emploi. Ici on veut choisir entre A ou pas A. 
+On peut aussi hésiter entre faire quelque chose ou ne pas le faire. C'est ce qu'il se passe par exemple lorsqu'au 1er janvier on se met comme objectif de se mettre au sport et que certains matins on à pas envie de sortir de son lit pour aller au gym ou pour faire son yoga matinal. C'est aussi ce qu'il se passe lorsqu'on est dans un emploi qui ne nous convient plus mais qu'on se sent trop épuisé pour chercher un emploi. On voit pourquoi on devrait chercher mais on se sent épuisés et rester dans le statut quo nous permet de ne pas dépenser de l'énergie dans une recherche d'emploi. Ici on veut choisir entre A ou pas A.
 
 L'ambivalence selon le contexte:
 
-Dépendamment du sujet discuté, une personne pourra se sentir plus ou moins ambivalente. Par exemple, on peut avoir une opinion tranchée sur l'avortement mais voir autant les avantages et les inconvénients d'une politique économique 
+Dépendamment du sujet discuté, une personne pourra se sentir plus ou moins ambivalente. Par exemple, on peut avoir une opinion tranchée sur l'avortement mais voir autant les avantages et les inconvénients d'une politique économique
 
-Trait de personnalité: 
+Trait de personnalité:
 
-Certaines personnes ressentent naturellement plus souvent de l'ambivalence que d'autres personnes. Elles ont plus souvent tendances à voir les 2 côtés de la médaille et ce peu importe le sujet. Tandis que d'autres personnes vont plus facilement prendre une décision quelque soit le sujet. 
+Certaines personnes ressentent naturellement plus souvent de l'ambivalence que d'autres personnes. Elles ont plus souvent tendances à voir les 2 côtés de la médaille et ce peu importe le sujet. Tandis que d'autres personnes vont plus facilement prendre une décision quelque soit le sujet.
 
-Dans la culture: 
+Dans la culture:
 
-Certaines cultures sont naturellement reconnues pour être plus tolérantes à la complexité et à la coexistance de deux opinions différentes. En Asie notamment,  il y a de nombreuses philosophies et spiritualités qui mettent en avant la dualité de la vie (Par exemple le Yin et le Yang). 
+Certaines cultures sont naturellement reconnues pour être plus tolérantes à la complexité et à la coexistance de deux opinions différentes. En Asie notamment,  il y a de nombreuses philosophies et spiritualités qui mettent en avant la dualité de la vie (Par exemple le Yin et le Yang).
 
 Dans les cultures occidentales on a plutôt tendance à préférer les opinions tranchés. On a souvent du mal à laisser coexister deux idées qui nous semblent opposés.
 
 Quand est-ce que l'ambivalence devient souffrante?
 
-Le sentiment d'ambivalence peut devenir difficile à vivre lorsque le sujet source du conflit interne est émotionnel et qu'il amène deux fortes réactions affectives. 
+Le sentiment d'ambivalence peut devenir difficile à vivre lorsque le sujet source du conflit interne est émotionnel et qu'il amène deux fortes réactions affectives.
 
-Quoi faire lorsqu'on l'on est ambivalent? 
+Quoi faire lorsqu'on l'on est ambivalent?
 
-* Lister les coûts et bénéfices de l'option A et de l'option B 
-* Est-ce que vous avez la sensation de manquer d'informations pour faire votre choix? Se renseigner sur le sujet pour mieux en connaître les tenants et aboutissants 
-* Vos options peuvent-elles coexister? 
-  * On a pas besoin de trancher sur tous les sujets 
-  * Laisse de la place à la compassion (enlève de la culpabilité) laisse de la place pour reconnaître l'émotion (Oui j'ai pas envie de me lever pour faire X mais je fais le choix de le faire parce que Y 
+* Lister les coûts et bénéfices de l'option A et de l'option B ou du statut quo
+* Est-ce que vous avez la sensation de manquer d'informations pour faire votre choix? Se renseigner sur le sujet pour mieux en connaître les tenants et aboutissants
+* Vos options peuvent-elles coexister?
+  * On a pas besoin de trancher sur tous les sujets
+  * Laisse de la place à la compassion (enlève de la culpabilité) laisse de la place pour reconnaître l'émotion (Oui j'ai pas envie de me lever pour faire X mais je fais le choix de le faire parce que Y
 * 
 
-2. Qu'est-ce que l'ambivalence? 
+1. Qu'est-ce que l'ambivalence?
 
-On est ambivalent lorsque l'on voit autant les aspect positifs et négatifs de quelque chose. 
+On est ambivalent lorsque l'on voit autant les aspect positifs et négatifs de quelque chose.
 
 * Attitude positive et négative envers quelque chose
-* Vouloir A ou B (choisir entre 2 choses différentes) 
-* Vouloir A ou pas A (choisir entre quelque chose ou rien) 
-* 1 Continuum entre oui et non vs 2 continuums entre Oui _-_-- et Oui +++ (idem pour Non) 
+* Vouloir A ou B (choisir entre 2 choses différentes)
+* Vouloir A ou pas A (choisir entre quelque chose ou rien)
+* 1 Continuum entre oui et non vs 2 continuums entre Oui _-_-- et Oui +++ (idem pour Non)
 * 
 
-3. Pourquoi est-ce important pour vous? Comment ça peut vous aider? 
+1. Pourquoi est-ce important pour vous? Comment ça peut vous aider?
 
-* Tolérance au conflit, à la complexité 
-* Mise en perspective 
-* Permet de chercher plus d'informations sur le sujets des 2 côtés 
-* Permet d'éviter de tomber dans le biais de confirmation 
-* Déculpabiliser de la difficulté d'un changement d'habitudes 
+* Tolérance au conflit, à la complexité
+* Mise en perspective
+* Permet de chercher plus d'informations sur le sujets des 2 côtés
+* Permet d'éviter de tomber dans le biais de confirmation
+* Déculpabiliser de la difficulté d'un changement d'habitudes
 
-4. Mise en pratique: 
+1. Mise en pratique:
 
-* Coût/bénéfices du changement ou du statut quo 
+* Coût/bénéfices du changement ou du statut quo
 
-Ouverture: 
+Ouverture:
 
-* Ambivalence dans le contexte des Conflits interpersonnels/sociétaux/politiques 
+* Ambivalence dans le contexte des Conflits interpersonnels/sociétaux/politiques
 
 Attitude strengh:
 
