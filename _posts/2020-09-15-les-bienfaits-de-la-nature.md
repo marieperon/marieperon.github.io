@@ -1,5 +1,5 @@
 ---
-layout: ''
+layout: post
 title: Les bienfaits de la nature
 excerpt: ''
 
