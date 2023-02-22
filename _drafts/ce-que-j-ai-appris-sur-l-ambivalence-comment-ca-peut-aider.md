@@ -12,7 +12,7 @@ Avant de pouvoir déterminer quoi faire, il faut comprendre ce qu'il se passe. B
 
 Mais c'est quoi au juste l'ambivalence?
 
-On est ambivalent lorsque l'on voit autant les aspect positifs, que les aspect négatifs de quelque chose. On reconnaît les coûts et les bénéfices de chacun des aspects de notre choix. On pèse le pour et le contre. Il nous semble alors très difficile, voir impossible de prendre une décision.
+On est ambivalent lorsque l'on voit autant les aspect positifs, que les aspect négatifs de quelque chose. On reconnaît les coûts et les bénéfices de chacun des aspects de notre choix mais impossible de prendre une décision.
 
 À contrario, lorsque l'on a arrêté notre choix, on a une opinion majoritairement positive ou négative du sujet. On a tranché! Lorsque l'on est pour quelque chose, à nos yeux, les aspects positifs dépassent largement les aspects négatifs. Tandis que lorsqu'on est contre quelque chose, les inconvénients nous semblent beaucoup plus important que les avantages.
 
