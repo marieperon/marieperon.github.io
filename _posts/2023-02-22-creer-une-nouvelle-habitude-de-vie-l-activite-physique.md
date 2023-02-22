@@ -1,7 +1,9 @@
 ---
-layout: ''
+layout: post
 title: Créer une nouvelle habitude de vie - L'activité physique
-excerpt: ''
+excerpt: Vous souhaitez modifier ou créer une nouvelle habitude de vie. Vous avez
+  essayé encore et encore mais sans succès. Vous n'arrivez pas à maintenir cette habitude
+  sur le long terme.  Est-ce possible que vous en fassiez trop dès le départ?
 
 ---
 Vous souhaitez modifier ou créer une nouvelle habitude de vie. Vous avez essayé encore et encore mais sans succès. Vous n'arrivez pas à maintenir cette habitude sur le long terme.
