@@ -57,10 +57,4 @@ Comme à l'étape 2, choisissez quelque chose de réaliste par rapport à votre 
 Encore une fois, il faut s'assurer de choisir quelque chose qui nous paraît réalisable et qui nous fait envie.
 
 **  
-Sources - À venir**:
-
-Marcus 1992 - Self efficacy and the stages of exercise behavior change
-
-Olander 2013 – Most effective technique to change physical activity behaviour and self efficacy in obese people
-
-Organisation mondiale de la santé [https://www.who.int/fr/news-room/fact-sheets/detail/physical-activity#:\~:text=Les%20recommandations%20mondiales%20pr%C3%A9conisent%20au,d'intensit%C3%A9%20soutenue%20par%20semaine. ]()
+Sources _(À venir)_**_:_
