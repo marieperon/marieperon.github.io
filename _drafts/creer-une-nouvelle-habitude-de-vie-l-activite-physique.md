@@ -57,7 +57,7 @@ Comme à l'étape 2, choisissez quelque chose de réaliste par rapport à votre 
 Encore une fois, il faut s'assurer de choisir quelque chose qui nous paraît réalisable et qui nous fait envie.
 
 **  
-Sources**:
+Sources - À venir**:
 
 Marcus 1992 - Self efficacy and the stages of exercise behavior change
 
