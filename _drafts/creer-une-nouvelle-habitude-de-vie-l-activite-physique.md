@@ -63,4 +63,4 @@ Marcus 1992 - Self efficacy and the stages of exercise behavior change
 
 Olander 2013 – Most effective technique to change physical activity behaviour and self efficacy in obese people
 
-[https://www.who.int/fr/news-room/fact-sheets/detail/physical-activity#:\~:text=Les%20recommandations%20mondiales%20pr%C3%A9conisent%20au,d'intensit%C3%A9%20soutenue%20par%20semaine. ]()
+Organisation mondiale de la santé [https://www.who.int/fr/news-room/fact-sheets/detail/physical-activity#:\~:text=Les%20recommandations%20mondiales%20pr%C3%A9conisent%20au,d'intensit%C3%A9%20soutenue%20par%20semaine. ]()
