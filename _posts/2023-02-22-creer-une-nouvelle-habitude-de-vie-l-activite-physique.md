@@ -10,7 +10,7 @@ Vous souhaitez modifier ou créer une nouvelle habitude de vie. Vous avez essay�
 
 Est-ce possible que vous en fassiez trop dès le départ?
 
-Prenons l'exemple de l'activité sportive. L'Organisation mondiale de la santé recommande aux adultes de faire chaque semaine :
+Prenons l'exemple de l'activité physique. L'Organisation mondiale de la santé recommande aux adultes de faire chaque semaine :
 
 * 150 à 300 minutes d'endurance d'intensité modérée ou 75 à 150 minutes d'endurance d'intensité soutenue (idéalement plus)
 * 2 séances de renforcement musculaire
